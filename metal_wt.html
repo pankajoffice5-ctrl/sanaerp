@@ -149,6 +149,7 @@ select:focus{
         <option value="steel">Steel</option>
         <option value="aluminum">Aluminum</option>
         <option value="stainless">Stainless Steel</option>
+        <option value="plain concrete">plain concrete</option>
     </select>
 
     <label>Material Type</label>
@@ -227,6 +228,10 @@ function calculate(){
         case "stainless":
             density = 8000;
             break;
+        
+         case "plain concrete":
+            density = 2400;
+            break;       
     }
 
     let w = 0;
